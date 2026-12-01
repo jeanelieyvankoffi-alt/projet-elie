@@ -33,7 +33,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const form = document.getElementById("quote-form");
   const status = document.getElementById("form-status");
   const emailAddress = "jeanelieyvankoffi@gmail.com";
-  const whatsappNumber = "255172258803";
+  const whatsappNumber = "2550172258803";
 
   function getFormData() {
     if (!form) return null;
